@@ -1,8 +1,8 @@
-# Don Elias Aktien Agent, Lauf vom 2026-12-19
+# Don Elias Aktien Agent, Lauf vom 2026-12-20
 
 Werte erfolgreich verarbeitet: 650
 Fehlgeschlagen: 15
-Laufzeit: 206 Sekunden
+Laufzeit: 225 Sekunden
 Werte mit veraltetem Kursdatum: 1
 
 ## Top 10 US Aktien
@@ -54,31 +54,31 @@ Werte mit veraltetem Kursdatum: 1
 
 | Rang | Wert | Score | 12-1 Momentum | 63 Tage | 21 Tage | Vola p.a. | ueber SMA200 |
 |---|---|---|---|---|---|---|---|
-| 1 | Rohoel Brent Future (BZ=F) | 65.0 | +52.1% | -9.3% | -2.1% | 57.6% | nein |
-| 2 | Rohoel WTI Future (CL=F) | 59.4 | +46.9% | -14.1% | -2.4% | 57.8% | nein |
+| 1 | Rohoel Brent Future (BZ=F) | 63.9 | +52.1% | -11.5% | -4.5% | 57.6% | nein |
+| 2 | Rohoel WTI Future (CL=F) | 59.4 | +46.9% | -14.7% | -3.0% | 57.8% | nein |
 | 3 | Erdgas Future (NG=F) | 42.0 | -18.0% | +20.4% | +9.3% | 90.1% | ja |
-| 4 | Weizen Future (ZW=F) | 30.9 | +12.6% | -24.3% | -3.4% | 29.2% | nein |
-| 5 | Kupfer Future (HG=F) | 22.6 | +3.4% | -20.4% | -4.3% | 28.4% | nein |
+| 4 | Weizen Future (ZW=F) | 30.8 | +12.6% | -24.3% | -3.4% | 29.2% | nein |
+| 5 | Kupfer Future (HG=F) | 22.9 | +3.4% | -19.4% | -3.1% | 28.4% | nein |
 | 6 | Mais Future (ZC=F) | 16.5 | -1.1% | -18.7% | +1.3% | 21.7% | nein |
-| 7 | Silber Future (SI=F) | 9.8 | -33.7% | -35.2% | -3.5% | 66.2% | nein |
+| 7 | Silber Future (SI=F) | 9.8 | -33.7% | -34.6% | -2.7% | 66.2% | nein |
 | 8 | Gold Future (GC=F) | 9.5 | -15.5% | -16.0% | -0.2% | 29.4% | nein |
 | 9 | Platin Future (PL=F) | 8.1 | -33.1% | -27.5% | -2.0% | 54.5% | nein |
-| 10 | Palladium Future (PA=F) | 3.7 | -47.6% | -29.8% | -0.9% | 56.4% | nein |
+| 10 | Palladium Future (PA=F) | 3.6 | -47.6% | -29.0% | +0.2% | 56.4% | nein |
 
 ## Top 10 Krypto
 
 | Rang | Wert | Score | 12-1 Momentum | 63 Tage | 21 Tage | Vola p.a. | ueber SMA200 |
 |---|---|---|---|---|---|---|---|
-| 1 | NEAR Protocol (NEAR-USD) | 69.2 | +111.2% | -50.0% | -18.0% | 92.1% | nein |
-| 2 | Quant (QNT-USD) | 62.7 | +82.2% | -37.0% | -12.8% | 123.0% | ja |
-| 3 | Zcash (ZEC-USD) | 59.6 | +93.8% | -39.7% | -5.6% | 106.9% | nein |
-| 4 | Monero (XMR-USD) | 34.5 | +27.6% | -37.2% | -17.2% | 68.6% | nein |
-| 5 | WhiteBIT Coin (WBT-USD) | 25.5 | +12.0% | -38.0% | -17.4% | 46.4% | nein |
-| 6 | Chainlink (LINK-USD) | 19.8 | -0.3% | -33.2% | -11.5% | 53.1% | nein |
-| 7 | OKB (OKB-USD) | 17.6 | -3.4% | -28.5% | -0.7% | 43.4% | nein |
-| 8 | Stellar (XLM-USD) | 15.4 | -19.6% | -32.0% | -2.6% | 70.2% | nein |
-| 9 | Shiba Inu (SHIB-USD) | 15.1 | -33.3% | -33.4% | -16.7% | 95.3% | nein |
-| 10 | TRON (TRX-USD) | 12.8 | -6.1% | -15.2% | -5.6% | 21.5% | nein |
+| 1 | NEAR Protocol (NEAR-USD) | 71.4 | +120.0% | -52.6% | -19.9% | 92.1% | nein |
+| 2 | Zcash (ZEC-USD) | 64.2 | +107.0% | -40.8% | -10.9% | 106.9% | nein |
+| 3 | Quant (QNT-USD) | 63.1 | +83.2% | -36.1% | -9.8% | 122.9% | ja |
+| 4 | Monero (XMR-USD) | 31.9 | +21.9% | -37.7% | -8.9% | 68.9% | nein |
+| 5 | Ethena (ENA-USD) | 30.9 | +8.9% | -33.3% | +26.2% | 99.9% | nein |
+| 6 | WhiteBIT Coin (WBT-USD) | 27.8 | +16.2% | -39.4% | -19.6% | 46.4% | nein |
+| 7 | Chainlink (LINK-USD) | 22.2 | +4.7% | -34.4% | -13.7% | 53.0% | nein |
+| 8 | Stellar (XLM-USD) | 15.4 | -18.8% | -33.9% | -3.9% | 70.3% | nein |
+| 9 | Shiba Inu (SHIB-USD) | 14.9 | -33.3% | -35.4% | -19.3% | 95.0% | nein |
+| 10 | BNB (BNB-USD) | 12.6 | -6.4% | -37.7% | -18.9% | 39.2% | nein |
 
 ## Aus der Rangliste ausgeschlossen: 7 Werte
 
@@ -95,7 +95,7 @@ Ausgeschlossen wird nur, was nachweislich ein Datenproblem hat, nie ein unbequem
 - **zu kurze Historie (19 Tage)**: 1 Werte
   - 1COV.DE (zu kurze Historie (19 Tage))
 - **kaum Bewegung**: 1 Werte
-  - RLUSD-USD (kaum Bewegung, Vola 0.19 Prozent, vermutlich Stablecoin)
+  - RLUSD-USD (kaum Bewegung, Vola 0.20 Prozent, vermutlich Stablecoin)
 - **Datenbruch**: 1 Werte
   - GRAM-USD (Datenbruch, groesster Tagessprung 125331 Prozent)
 
@@ -107,15 +107,15 @@ Ausgeschlossen wird nur, was nachweislich ein Datenproblem hat, nie ein unbequem
 - HYPE-USD: 404 Symbol unbekannt
 - CC-USD: 404 Symbol unbekannt
 - UNI-USD: 404 Symbol unbekannt
-- BTW-USD: 404 Symbol unbekannt
-- SUI-USD: 404 Symbol unbekannt
 - USYC-USD: 404 Symbol unbekannt
+- SUI-USD: 404 Symbol unbekannt
 - USDY-USD: 404 Symbol unbekannt
 - EURSAFO-USD: 404 Symbol unbekannt
 - TAO-USD: 404 Symbol unbekannt
+- BTW-USD: 404 Symbol unbekannt
 - USD1-USD: 404 Symbol unbekannt
-- PEPE-USD: 404 Symbol unbekannt
 - U-USD: 404 Symbol unbekannt
+- PEPE-USD: 404 Symbol unbekannt
 
 ---
 Kursquelle: Yahoo Finance, dividendenbereinigte Tagesschlusskurse. Die Rangliste der groessten Coins kommt von CoinGecko. Keine Echtzeitdaten. Diese Auswertung ist Statistik, keine Anlageberatung.
