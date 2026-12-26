@@ -1,8 +1,8 @@
-# Don Elias Aktien Agent, Lauf vom 2026-12-25
+# Don Elias Aktien Agent, Lauf vom 2026-12-26
 
 Werte erfolgreich verarbeitet: 651
 Fehlgeschlagen: 14
-Laufzeit: 225 Sekunden
+Laufzeit: 217 Sekunden
 Werte mit veraltetem Kursdatum: 1
 
 ## Top 10 US Aktien
@@ -33,7 +33,7 @@ Werte mit veraltetem Kursdatum: 1
 | 7 | Merck (MRK.DE) | 85.7 | +24.9% | +14.3% | +3.4% | 26.4% | ja |
 | 8 | RWE (RWE.DE) | 84.8 | +28.9% | +1.9% | +6.2% | 25.5% | ja |
 | 9 | E.ON (EOAN.DE) | 84.0 | +19.6% | +11.8% | +3.3% | 22.5% | ja |
-| 10 | DHL Group (DHL.DE) | 80.9 | +25.9% | +2.4% | +4.0% | 26.1% | ja |
+| 10 | DHL Group (DHL.DE) | 81.1 | +25.9% | +2.4% | +4.0% | 26.1% | ja |
 
 ## Top 10 ETFs
 
@@ -44,11 +44,11 @@ Werte mit veraltetem Kursdatum: 1
 | 3 | Energy Select Sector (XLE) | 91.3 | +37.7% | +0.1% | +2.7% | 24.0% | ja |
 | 4 | Consumer Staples Select (XLP) | 90.2 | +20.0% | +8.5% | -3.1% | 16.2% | ja |
 | 5 | Health Care Select Sector (XLV) | 86.5 | +20.2% | +6.3% | -1.8% | 17.4% | ja |
-| 6 | Vanguard Dividend Appreciation (VIG) | 80.1 | +10.3% | +3.6% | +1.3% | 11.9% | ja |
-| 7 | Vanguard High Dividend (VYM) | 78.3 | +10.3% | +2.2% | +2.5% | 11.7% | ja |
-| 8 | iShares MSCI Min Volatility (USMV) | 77.6 | +7.4% | +5.0% | +2.2% | 10.4% | ja |
-| 9 | Real Estate Select Sector (XLRE) | 77.5 | +9.8% | +8.7% | +3.9% | 15.0% | ja |
-| 10 | Vanguard Real Estate (VNQ) | 76.7 | +9.6% | +7.7% | +3.4% | 14.6% | ja |
+| 6 | Vanguard Dividend Appreciation (VIG) | 80.3 | +10.3% | +3.6% | +1.3% | 11.9% | ja |
+| 7 | Vanguard High Dividend (VYM) | 78.4 | +10.3% | +2.2% | +2.5% | 11.7% | ja |
+| 8 | iShares MSCI Min Volatility (USMV) | 77.8 | +7.4% | +5.0% | +2.2% | 10.4% | ja |
+| 9 | Real Estate Select Sector (XLRE) | 77.6 | +9.8% | +8.7% | +3.9% | 15.0% | ja |
+| 10 | Vanguard Real Estate (VNQ) | 76.9 | +9.6% | +7.7% | +3.4% | 14.6% | ja |
 
 ## Top 10 Rohstoffe
 
@@ -59,26 +59,26 @@ Werte mit veraltetem Kursdatum: 1
 | 3 | Erdgas Future (NG=F) | 37.4 | -25.1% | +14.8% | +5.4% | 89.4% | ja |
 | 4 | Weizen Future (ZW=F) | 28.7 | +10.2% | -21.8% | -3.4% | 29.2% | nein |
 | 5 | Mais Future (ZC=F) | 15.7 | -3.0% | -15.6% | +2.7% | 21.8% | nein |
-| 6 | Kupfer Future (HG=F) | 14.3 | -7.5% | -16.9% | +2.3% | 28.0% | nein |
+| 6 | Kupfer Future (HG=F) | 14.4 | -7.5% | -16.9% | +2.3% | 28.0% | nein |
 | 7 | Silber Future (SI=F) | 7.1 | -47.6% | -30.7% | +5.9% | 65.7% | nein |
 | 8 | Gold Future (GC=F) | 7.0 | -21.9% | -12.5% | +3.1% | 29.4% | nein |
-| 9 | Platin Future (PL=F) | 3.9 | -49.7% | -19.9% | +11.1% | 52.6% | nein |
-| 10 | Palladium Future (PA=F) | 2.2 | -58.1% | -23.9% | +10.8% | 54.0% | nein |
+| 9 | Platin Future (PL=F) | 4.0 | -49.7% | -19.9% | +11.1% | 52.6% | nein |
+| 10 | Palladium Future (PA=F) | 2.3 | -58.1% | -23.9% | +10.8% | 54.0% | nein |
 
 ## Top 10 Krypto
 
 | Rang | Wert | Score | 12-1 Momentum | 63 Tage | 21 Tage | Vola p.a. | ueber SMA200 |
 |---|---|---|---|---|---|---|---|
-| 1 | Zcash (ZEC-USD) | 82.8 | +177.0% | -30.6% | -10.1% | 111.8% | nein |
-| 2 | NEAR Protocol (NEAR-USD) | 65.8 | +108.9% | -51.6% | -23.0% | 92.1% | nein |
-| 3 | Quant (QNT-USD) | 52.2 | +51.9% | -32.8% | +4.1% | 123.3% | ja |
-| 4 | Ethena (ENA-USD) | 24.1 | -32.2% | -33.2% | +56.5% | 97.9% | ja |
-| 5 | Monero (XMR-USD) | 15.2 | -18.7% | -33.1% | +38.1% | 68.8% | nein |
-| 6 | OKB (OKB-USD) | 13.2 | -15.0% | -24.3% | +13.4% | 43.5% | nein |
-| 7 | Shiba Inu (SHIB-USD) | 11.5 | -50.0% | -34.6% | +9.0% | 95.1% | nein |
-| 8 | Chainlink (LINK-USD) | 11.0 | -21.7% | -32.2% | +6.4% | 52.4% | nein |
-| 9 | WhiteBIT Coin (WBT-USD) | 10.9 | -16.5% | -34.7% | +9.9% | 46.7% | nein |
-| 10 | Stellar (XLM-USD) | 9.8 | -40.7% | -30.5% | +16.5% | 70.1% | nein |
+| 1 | Zcash (ZEC-USD) | 76.4 | +155.1% | -33.1% | -2.4% | 111.8% | nein |
+| 2 | NEAR Protocol (NEAR-USD) | 65.8 | +109.6% | -50.3% | -20.7% | 92.0% | nein |
+| 3 | Quant (QNT-USD) | 51.6 | +50.8% | -33.6% | +6.4% | 123.3% | ja |
+| 4 | Ethena (ENA-USD) | 18.9 | -26.4% | -34.3% | +45.2% | 97.8% | nein |
+| 5 | Monero (XMR-USD) | 12.6 | -29.4% | -34.5% | +63.2% | 69.3% | nein |
+| 6 | Stellar (XLM-USD) | 12.1 | -31.0% | -32.6% | -1.8% | 70.1% | nein |
+| 7 | OKB (OKB-USD) | 12.0 | -17.7% | -25.3% | +17.7% | 43.4% | nein |
+| 8 | Shiba Inu (SHIB-USD) | 11.0 | -50.0% | -37.0% | +5.0% | 94.8% | nein |
+| 9 | Chainlink (LINK-USD) | 10.9 | -21.8% | -32.6% | +7.8% | 52.3% | nein |
+| 10 | WhiteBIT Coin (WBT-USD) | 9.9 | -18.7% | -35.2% | +12.7% | 46.6% | nein |
 
 ## Aus der Rangliste ausgeschlossen: 7 Werte
 
