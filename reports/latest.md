@@ -1,97 +1,97 @@
-# Don Elias Aktien Agent, Lauf vom 2026-12-29
+# Don Elias Aktien Agent, Lauf vom 2026-12-30
 
 Werte erfolgreich verarbeitet: 651
 Fehlgeschlagen: 14
-Laufzeit: 227 Sekunden
+Laufzeit: 219 Sekunden
 Werte mit veraltetem Kursdatum: 1
 
 ## Top 10 US Aktien
 
 | Rang | Wert | Score | 12-1 Momentum | 63 Tage | 21 Tage | Vola p.a. | ueber SMA200 |
 |---|---|---|---|---|---|---|---|
-| 1 | MRNA (MRNA) | 100.0 | +574.3% | +19.0% | +6.3% | 194.5% | ja |
-| 2 | SN (SN) | 99.8 | +106.0% | +36.6% | +6.9% | 43.1% | ja |
-| 3 | MPC (MPC) | 99.7 | +111.4% | -6.2% | +5.5% | 38.0% | ja |
-| 4 | PSX (PSX) | 99.5 | +87.7% | +0.2% | +7.6% | 33.0% | ja |
-| 5 | TGT (TGT) | 99.4 | +83.3% | +2.4% | -5.8% | 32.0% | ja |
-| 6 | DGX (DGX) | 99.2 | +53.0% | +14.6% | +2.2% | 23.9% | ja |
-| 7 | VLO (VLO) | 98.8 | +99.3% | -6.0% | +13.3% | 39.8% | ja |
-| 8 | LH (LH) | 98.6 | +45.8% | +23.6% | +3.7% | 24.0% | ja |
-| 9 | MSI (MSI) | 98.4 | +44.5% | +26.0% | +5.3% | 25.3% | ja |
-| 10 | KO (KO) | 98.3 | +40.3% | +8.8% | -2.3% | 19.0% | ja |
+| 1 | MRNA (MRNA) | 100.0 | +632.8% | +23.4% | +9.8% | 194.5% | ja |
+| 2 | MPC (MPC) | 99.8 | +122.4% | -3.9% | +4.7% | 38.0% | ja |
+| 3 | SN (SN) | 99.7 | +107.9% | +35.4% | +4.3% | 43.1% | ja |
+| 4 | PSX (PSX) | 99.5 | +93.5% | +3.8% | +8.1% | 33.1% | ja |
+| 5 | VLO (VLO) | 99.2 | +103.8% | -2.6% | +14.7% | 39.9% | ja |
+| 6 | DGX (DGX) | 99.1 | +51.6% | +18.3% | +3.8% | 23.9% | ja |
+| 7 | LH (LH) | 98.9 | +46.7% | +24.4% | +3.7% | 24.0% | ja |
+| 8 | TGT (TGT) | 98.8 | +77.5% | +3.5% | -5.8% | 31.8% | ja |
+| 9 | MSI (MSI) | 98.4 | +45.3% | +28.6% | +5.3% | 25.3% | ja |
+| 10 | KO (KO) | 98.3 | +40.5% | +9.1% | -2.2% | 19.0% | ja |
 
 ## Top 10 Deutsche Aktien
 
 | Rang | Wert | Score | 12-1 Momentum | 63 Tage | 21 Tage | Vola p.a. | ueber SMA200 |
 |---|---|---|---|---|---|---|---|
-| 1 | Deutsche Boerse (DB1.DE) | 98.9 | +47.4% | +14.0% | +3.2% | 22.5% | ja |
-| 2 | Henkel (HEN3.DE) | 97.2 | +31.1% | +17.3% | -2.0% | 20.7% | ja |
-| 3 | Symrise (SY1.DE) | 95.5 | +44.5% | +5.8% | +1.8% | 27.5% | ja |
-| 4 | Allianz (ALV.DE) | 93.9 | +23.9% | +14.8% | +5.7% | 18.9% | ja |
-| 5 | Hannover Rueck (HNR1.DE) | 92.4 | +21.7% | +17.8% | +1.4% | 19.8% | ja |
-| 6 | Merck (MRK.DE) | 85.4 | +25.5% | +13.0% | +4.1% | 26.5% | ja |
-| 7 | Muenchener Rueck (MUV2.DE) | 84.6 | +14.2% | +18.4% | +2.0% | 20.0% | ja |
-| 8 | Bayer (BAYN.DE) | 84.3 | +39.4% | +13.5% | +5.0% | 39.8% | ja |
-| 9 | E.ON (EOAN.DE) | 83.5 | +18.1% | +14.3% | +2.4% | 22.4% | ja |
-| 10 | DHL Group (DHL.DE) | 82.1 | +26.6% | +3.3% | +3.4% | 26.1% | ja |
+| 1 | Deutsche Boerse (DB1.DE) | 98.6 | +46.4% | +14.1% | +2.0% | 22.5% | ja |
+| 2 | Henkel (HEN3.DE) | 96.6 | +30.8% | +18.8% | -2.1% | 20.7% | ja |
+| 3 | Symrise (SY1.DE) | 95.3 | +45.9% | +8.7% | +2.3% | 27.5% | ja |
+| 4 | Allianz (ALV.DE) | 94.1 | +23.4% | +16.8% | +5.0% | 18.9% | ja |
+| 5 | Hannover Rueck (HNR1.DE) | 91.5 | +20.7% | +19.2% | +1.9% | 19.8% | ja |
+| 6 | E.ON (EOAN.DE) | 83.5 | +19.0% | +15.2% | +2.9% | 22.4% | ja |
+| 7 | Merck (MRK.DE) | 82.9 | +24.9% | +12.6% | +3.2% | 26.4% | ja |
+| 8 | Bayer (BAYN.DE) | 82.8 | +38.8% | +16.4% | +5.6% | 39.8% | ja |
+| 9 | Muenchener Rueck (MUV2.DE) | 82.5 | +13.6% | +19.6% | +2.7% | 20.0% | ja |
+| 10 | DHL Group (DHL.DE) | 80.7 | +26.7% | +4.0% | +3.1% | 26.1% | ja |
 
 ## Top 10 ETFs
 
 | Rang | Wert | Score | 12-1 Momentum | 63 Tage | 21 Tage | Vola p.a. | ueber SMA200 |
 |---|---|---|---|---|---|---|---|
-| 1 | Schwab US Dividend Equity (SCHD) | 99.1 | +29.7% | +5.8% | -1.0% | 12.6% | ja |
-| 2 | United States Oil Fund (USO) | 95.0 | +99.3% | -9.7% | -3.1% | 52.0% | ja |
-| 3 | Energy Select Sector (XLE) | 91.9 | +39.1% | +0.3% | +2.3% | 24.0% | ja |
-| 4 | Consumer Staples Select (XLP) | 89.6 | +19.6% | +8.5% | -3.3% | 16.2% | ja |
-| 5 | Health Care Select Sector (XLV) | 84.2 | +18.9% | +5.9% | -1.3% | 17.4% | ja |
-| 6 | Vanguard Dividend Appreciation (VIG) | 80.4 | +10.2% | +4.2% | +1.0% | 11.9% | ja |
-| 7 | Vanguard High Dividend (VYM) | 80.3 | +10.5% | +3.0% | +2.0% | 11.7% | ja |
-| 8 | iShares MSCI Min Volatility (USMV) | 78.9 | +7.6% | +5.5% | +1.7% | 10.4% | ja |
-| 9 | Real Estate Select Sector (XLRE) | 78.3 | +10.1% | +9.3% | +3.0% | 15.0% | ja |
-| 10 | Vanguard Real Estate (VNQ) | 77.5 | +9.9% | +8.3% | +2.5% | 14.6% | ja |
+| 1 | Schwab US Dividend Equity (SCHD) | 99.4 | +31.2% | +6.5% | -2.0% | 12.6% | ja |
+| 2 | Energy Select Sector (XLE) | 93.6 | +41.4% | +2.6% | +2.3% | 24.0% | ja |
+| 3 | United States Oil Fund (USO) | 91.3 | +101.2% | -7.1% | -3.4% | 52.0% | nein |
+| 4 | Consumer Staples Select (XLP) | 89.6 | +20.0% | +9.0% | -3.7% | 16.2% | ja |
+| 5 | Health Care Select Sector (XLV) | 83.1 | +19.0% | +6.4% | -1.4% | 17.4% | ja |
+| 6 | Vanguard High Dividend (VYM) | 82.0 | +11.9% | +3.2% | +0.7% | 11.7% | ja |
+| 7 | Vanguard Dividend Appreciation (VIG) | 81.8 | +11.4% | +4.3% | -0.2% | 11.9% | ja |
+| 8 | iShares MSCI Min Volatility (USMV) | 80.9 | +8.6% | +5.7% | +0.8% | 10.4% | ja |
+| 9 | Real Estate Select Sector (XLRE) | 77.2 | +10.6% | +8.5% | +1.7% | 15.0% | ja |
+| 10 | Vanguard Real Estate (VNQ) | 76.2 | +10.4% | +7.6% | +1.2% | 14.6% | ja |
 
 ## Top 10 Rohstoffe
 
 | Rang | Wert | Score | 12-1 Momentum | 63 Tage | 21 Tage | Vola p.a. | ueber SMA200 |
 |---|---|---|---|---|---|---|---|
-| 1 | Rohoel Brent Future (BZ=F) | 63.4 | +54.1% | -15.1% | -7.9% | 57.7% | nein |
-| 2 | Rohoel WTI Future (CL=F) | 56.8 | +43.4% | -11.7% | -3.9% | 57.8% | nein |
-| 3 | Weizen Future (ZW=F) | 27.8 | +9.2% | -21.0% | -3.4% | 29.4% | nein |
-| 4 | Erdgas Future (NG=F) | 22.0 | -12.1% | -8.6% | -20.8% | 89.1% | nein |
-| 5 | Mais Future (ZC=F) | 17.9 | -0.7% | -15.0% | -0.7% | 21.9% | nein |
-| 6 | Kupfer Future (HG=F) | 15.7 | -3.7% | -16.5% | -0.8% | 27.3% | nein |
-| 7 | Gold Future (GC=F) | 9.2 | -16.7% | -14.0% | -1.0% | 29.0% | nein |
-| 8 | Platin Future (PL=F) | 8.5 | -41.1% | -16.1% | +8.6% | 50.4% | nein |
-| 9 | Silber Future (SI=F) | 7.3 | -44.2% | -29.2% | -1.4% | 64.3% | nein |
-| 10 | Palladium Future (PA=F) | 3.1 | -48.5% | -21.4% | +7.4% | 51.4% | nein |
+| 1 | Rohoel Brent Future (BZ=F) | 62.7 | +57.2% | -16.8% | -11.1% | 57.9% | nein |
+| 2 | Rohoel WTI Future (CL=F) | 52.0 | +43.5% | -17.0% | -6.5% | 57.9% | nein |
+| 3 | Weizen Future (ZW=F) | 27.6 | +9.3% | -18.8% | -2.1% | 29.3% | nein |
+| 4 | Erdgas Future (NG=F) | 23.6 | -8.2% | -7.7% | -19.1% | 89.2% | nein |
+| 5 | Mais Future (ZC=F) | 22.4 | -0.4% | -11.1% | +1.0% | 21.9% | nein |
+| 6 | Kupfer Future (HG=F) | 16.8 | -3.0% | -15.1% | +0.8% | 27.3% | nein |
+| 7 | Gold Future (GC=F) | 9.3 | -15.3% | -15.4% | -3.0% | 29.0% | nein |
+| 8 | Silber Future (SI=F) | 7.8 | -38.8% | -32.6% | -4.7% | 63.6% | nein |
+| 9 | Platin Future (PL=F) | 6.5 | -36.1% | -20.1% | +4.8% | 49.5% | nein |
+| 10 | Palladium Future (PA=F) | 3.0 | -46.2% | -23.4% | +2.2% | 51.1% | nein |
 
 ## Top 10 Krypto
 
 | Rang | Wert | Score | 12-1 Momentum | 63 Tage | 21 Tage | Vola p.a. | ueber SMA200 |
 |---|---|---|---|---|---|---|---|
-| 1 | Zcash (ZEC-USD) | 74.4 | +142.7% | -37.4% | +6.7% | 111.5% | nein |
-| 2 | NEAR Protocol (NEAR-USD) | 66.0 | +111.8% | -52.3% | -23.9% | 92.0% | nein |
-| 3 | Quant (QNT-USD) | 53.3 | +61.5% | -41.5% | -2.0% | 123.3% | ja |
-| 4 | Ethena (ENA-USD) | 24.1 | -2.0% | -41.4% | +11.7% | 97.6% | nein |
-| 5 | OKB (OKB-USD) | 19.7 | -6.1% | -21.1% | +9.6% | 43.6% | nein |
-| 6 | Monero (XMR-USD) | 16.9 | -10.1% | -35.6% | +12.7% | 68.9% | nein |
-| 7 | WhiteBIT Coin (WBT-USD) | 12.6 | -11.0% | -36.4% | +0.7% | 46.5% | nein |
-| 8 | Stellar (XLM-USD) | 10.6 | -32.2% | -35.8% | -9.9% | 69.9% | nein |
-| 9 | Shiba Inu (SHIB-USD) | 10.1 | -50.0% | -38.4% | +2.7% | 94.7% | nein |
-| 10 | Chainlink (LINK-USD) | 9.6 | -22.7% | -34.8% | +3.7% | 52.2% | nein |
+| 1 | Zcash (ZEC-USD) | 84.6 | +150.8% | -27.8% | +18.7% | 112.0% | ja |
+| 2 | NEAR Protocol (NEAR-USD) | 62.1 | +100.5% | -48.2% | -12.8% | 92.3% | nein |
+| 3 | Quant (QNT-USD) | 43.6 | +64.9% | -42.9% | -5.0% | 123.3% | nein |
+| 4 | OKB (OKB-USD) | 23.4 | +0.7% | -22.0% | +2.8% | 43.6% | nein |
+| 5 | Ethena (ENA-USD) | 22.7 | -5.8% | -40.0% | +25.1% | 97.9% | nein |
+| 6 | Monero (XMR-USD) | 19.3 | -2.8% | -32.6% | +13.1% | 68.8% | nein |
+| 7 | WhiteBIT Coin (WBT-USD) | 13.8 | -7.0% | -36.1% | -3.8% | 46.6% | nein |
+| 8 | Stellar (XLM-USD) | 11.2 | -30.4% | -36.3% | -10.9% | 69.9% | nein |
+| 9 | Chainlink (LINK-USD) | 10.9 | -18.7% | -35.9% | +0.0% | 52.3% | nein |
+| 10 | Shiba Inu (SHIB-USD) | 10.2 | -50.0% | -38.4% | +2.7% | 94.7% | nein |
 
 ## Aus der Rangliste ausgeschlossen: 7 Werte
 
 Ausgeschlossen wird nur, was nachweislich ein Datenproblem hat, nie ein unbequemer Kurs. Jeder Fall steht hier mit Grund.
 
-- **zu kurze Historie (149 Tage)**: 1 Werte
-  - FDXF (zu kurze Historie (149 Tage))
-- **zu kurze Historie (136 Tage)**: 1 Werte
-  - HONA (zu kurze Historie (136 Tage))
+- **zu kurze Historie (150 Tage)**: 1 Werte
+  - FDXF (zu kurze Historie (150 Tage))
+- **zu kurze Historie (137 Tage)**: 1 Werte
+  - HONA (zu kurze Historie (137 Tage))
 - **Split oder Umstellung**: 1 Werte
   - MNST (Split oder Umstellung, Tagessprung 96 Prozent entspricht Faktor 2)
-- **zu kurze Historie (61 Tage)**: 1 Werte
-  - VYLR (zu kurze Historie (61 Tage))
+- **zu kurze Historie (62 Tage)**: 1 Werte
+  - VYLR (zu kurze Historie (62 Tage))
 - **zu kurze Historie (19 Tage)**: 1 Werte
   - 1COV.DE (zu kurze Historie (19 Tage))
 - **kaum Bewegung**: 1 Werte
@@ -111,10 +111,10 @@ Ausgeschlossen wird nur, was nachweislich ein Datenproblem hat, nie ein unbequem
 - EURSAFO-USD: 404 Symbol unbekannt
 - USDY-USD: 404 Symbol unbekannt
 - SUI-USD: 404 Symbol unbekannt
-- TAO-USD: 404 Symbol unbekannt
 - USD1-USD: 404 Symbol unbekannt
-- VVV-USD: 404 Symbol unbekannt
 - U-USD: 404 Symbol unbekannt
+- TAO-USD: 404 Symbol unbekannt
+- VVV-USD: 404 Symbol unbekannt
 
 ---
 Kursquelle: Yahoo Finance, dividendenbereinigte Tagesschlusskurse. Die Rangliste der groessten Coins kommt von CoinGecko. Keine Echtzeitdaten. Diese Auswertung ist Statistik, keine Anlageberatung.
